@@ -1,4 +1,4 @@
-﻿import pytest
+import pytest
 from datetime import date
 from django.core.management import call_command
 from django.urls import reverse
